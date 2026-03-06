@@ -1,0 +1,194 @@
+/* ================= HeroSearch.css ================= */
+body {
+  font-size: large;
+  background: #f9f9f9;
+  font-family: sans-serif;
+  color: #222;
+}
+
+/* HERO */
+.hero2 {
+  margin-top: 5rem;
+  padding-top: 5rem;
+  height: 350px;
+  background: url("/public/images/hero-img.avif") center/cover no-repeat;
+  position: relative;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+}
+
+.hero-overlay h1 { font-size: 5rem; font-weight: 700; }
+.hero-overlay p { margin-top: 1rem; font-size: 2rem; }
+
+/* SEARCH BAR */
+.search-bar, .search-box {
+    height: auto;
+    width: 80%;
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr) auto;
+  gap: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -40px;
+}
+
+.search-box { width: 85%; gap: 20px; }
+
+.field label, .search-box label { font-size: 1.5rem; color: #666; }
+.field select, .search-box select { border: none; outline: none; font-size: 1.2.9rem; margin-top: 4px; }
+
+.search-btn1 {
+  width: 100px;
+  height: 50px;
+  background: #fbbc04;
+  color: white;
+  text-align: center;
+  border: none;
+  border-radius: 10px;
+  font-size: 2.5rem;
+  padding: 0 18px;
+  cursor: pointer;
+}
+
+
+/* CONTENT */
+.content {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  padding: 80px 8%;
+  align-items: center;
+}
+
+.left h2 {
+  position: relative;
+  left: -8rem;
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.left p {
+  font-size: medium;
+  position: relative;
+  left: -8rem;
+  color: #555;
+  line-height: 1.5;
+  text-align: left;
+}
+
+.main-btn {
+  position: relative;
+  left: -5rem;
+  margin-top: 25px;
+  background: #2f3e46;
+  color: white;
+  border: none;
+  padding: 14px 26px;
+  border-radius: 10px;
+}
+
+/* RIGHT SIDE */
+.right {
+position: relative;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+/* yellow half circle like reference */
+.yellow-bg {
+position: absolute;
+left: 5rem;
+width: 450px;
+height: 220px;
+background: #ffd56a;
+border-top-left-radius: 200px;
+border-top-right-radius: 200px;
+bottom: 0;
+z-index: 0;
+}
+.student {
+  width: 280px;
+  z-index: 2;
+  position: relative;
+  left: -1rem;
+}
+
+.card {
+position: absolute;
+display: flex;
+align-items: center;
+gap: 12px;
+background: white;
+padding: 16px 20px;
+border-radius: 14px;
+box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+z-index: 3;
+}
+
+
+.card strong {
+font-size: 20px;
+}
+
+
+.card span {
+display: block;
+font-size: 13px;
+color: #666;
+}
+
+.c1 {
+top: 10;
+right: -8rem;
+}
+
+
+.c2 {
+bottom: 40px;
+right: -8rem;
+}
+
+
+.c3 {
+bottom: 20px;
+left: -50px;
+}
+
+
+.small-img {
+height: 38px;
+width: 38px;
+}
+@media (max-width: 900px) {
+.content {
+grid-template-columns: 1fr;
+text-align: center;
+}
+
+
+.right {
+margin-top: 40px;
+}
+
+
+.c1,
+.c2,
+.c3 {
+position: static;
+margin-top: 12px;
+}
+}

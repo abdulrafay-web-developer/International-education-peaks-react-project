@@ -1,0 +1,29 @@
+.header {
+    position: relative;
+    top: 95px;
+    width: 100%;
+    padding: 1rem 12%;
+    background-color: white;
+    height: 40px;
+    display: flex;
+    align-items: center;
+}
+
+.navbar {
+    display: flex;
+    gap: 10rem;
+}
+
+.navbar a {
+    font-size: 1.8rem;
+    color: black;
+    font-weight: 500;
+    transition: 0.3s;
+    border-bottom: 3px solid transparent;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: red;
+    border-bottom: 3px solid red;
+}

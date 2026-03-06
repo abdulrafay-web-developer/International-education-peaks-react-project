@@ -1,0 +1,208 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f6f6f6;
+  overflow-x: hidden; /* Horizontal scroll ko prevent karega */
+}
+.contact-page1 {
+  padding-top: 120px; /* Navbar ke neeche space create kare */
+}
+
+.contact-form1 {
+  max-width: 700px;
+  margin: 4rem auto; /* Top aur bottom margin */
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border: 1px solid #ccc;
+}
+
+/* Baaki CSS waise ka waise rahegi */
+
+
+header {
+  text-align: center;
+  padding: 20px;
+}
+
+header h1 {
+  font-size: 3.4rem;
+  color: #333;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+header p {
+  font-size: 1.3rem;
+  color: #555;
+  margin-top: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.contact-form1 {
+  max-width: 700px;
+  height: 650px;
+  margin: 4rem auto;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border: 1px solid #ccc;
+}
+
+.form-row1 {
+  display: flex;
+  gap: 40px;
+}
+
+.form-group1 {
+  flex: 1;
+  margin-bottom: 30px;
+  position: relative;
+  top: 4rem;
+  left: 2rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 16px;
+  font-weight: 500;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #333;
+}
+
+input,
+textarea {
+  width: 85%;
+  height: 50px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 50px;
+  font-size: 12px;
+}
+
+textarea {
+  resize: none;
+  height: 80px;
+}
+
+#submit-btn {
+  display: block;
+  width: 30%;
+  height: 60px;
+  padding: 10px;
+  background-color: black;
+  color: #fff;
+  border: none;
+  border-radius: 50px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  text-align: center;
+  position: relative;
+  top: 6rem;
+  left: 3rem;
+}
+
+#submit-btn:hover {
+  background-color: #2c0054;
+}
+
+.faq-section1 {
+  max-width: 700px;
+  margin: 0 auto 4rem auto;
+  padding: 20px;
+  text-align: left;
+}
+
+.faq-section1 h2 {
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  color: black;
+  margin-bottom: 70px;
+  font-size: 2.7rem;
+}
+
+.faq-item1 {
+  border-bottom: 1px solid #ddd;
+  padding: 15px 0;
+}
+
+.faq-question1 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  margin: 10px 0;
+  cursor: pointer;
+}
+
+.faq-question1:hover .faq-icon1 {
+  background-color: black;
+  color: white;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.faq-question1 p {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 600;
+  color: #333;
+  font-size: 1.3rem;
+  text-align: start;
+  flex: 1;
+  position: relative;
+  left: 3rem;
+}
+
+.faq-icon1 {
+  font-size: 30px;
+  font-weight: bold;
+  color: #3d0073;
+  background-color: #e8e8e8;
+  text-align: center;
+  border-radius: 10px;
+  height: 50px;
+  width: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 10px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.faq-icon1:hover {
+  background-color: black;
+  color: white;
+}
+
+.faq-answer1 {
+  display: none;
+  padding-top: 10px;
+  font-size: 14px;
+  color: #555;
+}
+
+.faq-answer1 p {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 500;
+  color: #333;
+  font-size: 1rem;
+  position: relative;
+  right: -6rem;
+}
+
+.faq-item1.active .faq-answer1 {
+  display: block;
+}
+
+.faq-item1.active .faq-icon1 {
+  transform: rotate(45deg);
+}
+
+hr {
+  margin-left: 15rem;
+  margin-right: 15rem;
+}
